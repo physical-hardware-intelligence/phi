@@ -54,6 +54,7 @@ For the shape of the whole project: **[`docs/00-overview.md`](docs/00-overview.m
 | **Run a trained policy on the arm** | [Deployment — inference](docs/deployment/README.md#1-on-robot--run-a-policy-from-your-terminal) |
 | **Train on the cluster** | [Explorer HPC](docs/hpc/explorer.md) |
 | **Do kinematics in sim** | [Simulation (MuJoCo)](simulation/README.md) |
+| **Learn RL from the ground up** | [RL — learning from reward](RL/README.md) |
 | **Know *why* a policy works** | [Theory notes](docs/theory/README.md) |
 | **Something is broken** | [Troubleshooting](docs/robots/so-arm101/troubleshooting.md) |
 | **Contribute** | [CONTRIBUTING](CONTRIBUTING.md) |
@@ -74,6 +75,7 @@ For the shape of the whole project: **[`docs/00-overview.md`](docs/00-overview.m
 ```
 docs/          the curriculum (mkdocs site)
 simulation/    MuJoCo + SO-101 kinematics — runs on a Mac
+RL/            reinforcement learning, toy MDPs up — runs on a laptop
 src/phi/       thin tooling over LeRobot
 configs/       pinned, seeded run configs
 datasets/      dataset cards — data lives on the HF Hub
@@ -95,6 +97,7 @@ env/ tests/    environments · unit + smoke tests
 | Experiment write-ups | **9** |
 | Rollouts scored on the real arm | **62**, against a written rubric |
 | Simulation | MuJoCo FK/IK on the SO-101, verified against the model |
+| RL | **1** toy entry (tabular REINFORCE); nothing on the arm yet |
 
 Cockpit is a Mac (record + teleop); training runs on a CUDA box or the Explorer cluster.
 
